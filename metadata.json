@@ -1,0 +1,7 @@
+{
+  "name": "SalesIQ - AI Coaching Platform",
+  "description": "Upload sales calls to get instant AI coaching, sentiment analysis, and meeting minutes using Gemini Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
